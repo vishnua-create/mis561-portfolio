@@ -1,4 +1,66 @@
-# mis561-portfolio
+# Vishnu Akumalla
+
+## About Me
+
+**Aiming for:** analyst roles in supply chain analytics, business analysis, and consulting
+
+MS in Management Information Systems (Eller College of Management, University of Arizona) with a Graduate Certificate in Business Intelligence & Analytics, graduating December 2026. B.E. in Mechanical Engineering from BITS Pilani. I build dashboards that answer one business decision at a time: the recommendation first, then the evidence and the data behind it.
+
+[Tableau Public](https://public.tableau.com/app/profile/vishnu.akumalla) · [LinkedIn](https://www.linkedin.com/in/vishnu-akumalla-639041273/)
+
+## Featured Work
+
+### Pilot Wildcat Rewards in Texas: 43% of its customers qualify, the highest of any large state
+
+**Client:** Bear Down Bank · **For:** VP of Card Growth · **Decision:** which one customer group receives the single pilot mailing of the Wildcat Rewards offer before the January launch
+
+**Recommendation:** Send the pilot to Texas. At a 670 FICO cutoff, 68 of its 159 customers (42.8%) meet all three credit-risk guardrails, against 20.4% across the bank (407 of 2,000). No other state with at least 50 customers exceeds 26.9%.
+
+**Built with:** Tableau (relationships, parameter, navigation buttons), Excel
+
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/vishnu.akumalla/viz/CardGrowthAnalysis-WildcatRewardsOffer/ExploratoryDashboard)
+
+### Replace 440 non-contactless cards early for $3,520; 1,253 more will be replaced automatically
+
+**Client:** Bear Down Bank · **For:** Director of Card Operations · **Decision:** which non-contactless cards justify one early-replacement batch at about $8 per card
+
+**Recommendation:** Replace the 440 non-contactless cards with more than 6 months until expiration, for $3,520. The other 1,253 expire within 6 months and will be replaced automatically, so including them would waste $10,024.
+
+**Built with:** Tableau (filter actions, navigation buttons), Excel
+
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/vishnu.akumalla/viz/CardPortfolioReview_17924780898620/ExploratoryDash)
+
+### Put Tables on the margin recovery plan: 64% of its orders lose money
+
+**Client:** Southwest Office Solutions · **For:** VP of Merchandising · **Decision:** which one product subcategory goes on the margin recovery plan for the coming fiscal year
+
+**Recommendation:** Tables. Its loss is systemic: 64% of individual Tables orders lose money, far more than any other subcategory. Bookcases and Supplies are also unprofitable, but on much smaller revenue.
+
+**Built with:** Tableau (filter actions, focus color), Excel
+
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/vishnu.akumalla/viz/AdvancinginExcelandTableauPt_1/ExploratoryDash)
+
+## More Work
+
+**Account service policy (Tableau):** which single change to the FY2026 account service policy Sales should fund to stop losing money on low-revenue accounts. [View on Tableau Public](https://public.tableau.com/app/profile/vishnu.akumalla/viz/AdvancinginExcelTableauPt_2/AccountPortfolioDashboard#1)
+
+**Industry growth rates (Tableau):** average three-year growth rate by industry. [View on Tableau Public](https://public.tableau.com/app/profile/vishnu.akumalla/viz/Flex1_17880550659370/Sheet1)
+
+**Data storytelling work sample and product pitch (Adobe Express):** a one-page work sample and a pitch deck for a fictional analytics firm. [See the adobe folder](adobe)
+
+## Training and Credentials
+
+**Power BI (DataCamp):** Introduction to Power BI, Introduction to DAX in Power BI, and Data Visualization in Power BI. [See the power-bi folder](power-bi)
+
+**Adobe Express:** Data Storytelling and Product Pitch with Generative AI trainings, with badges. [See the adobe folder](adobe)
+
+**AI Fluency: Framework & Foundations:** certificate of completion. [See the ai folder](ai)
+
+## How I Use AI
+
+I use AI as a second reader: to plan calculations, check my counts against the source files, critique dashboards, and tighten my writing. I don't rely on it for the numbers or the conclusions. I verify every figure against the data and make the final recommendation myself. [See the ai folder](ai)
+
+## Course Log
 
 Portfolio of projects from my Data Visualization course. This will include the completion of assignments in Excel, Tableau, Power BI through DataCamp, Adobe Express, and various AI tools. 
 
