@@ -50,6 +50,8 @@ MS in Management Information Systems (Eller College of Management, University of
 
 ## Training and Credentials
 
+[Power BI skills story (Tableau Public)](https://public.tableau.com/app/profile/vishnu.akumalla/viz/PowerBITrainingCertifications_17905794516940/PowerBIStory) 
+
 **Power BI (DataCamp):** Introduction to Power BI, Introduction to DAX in Power BI, and Data Visualization in Power BI. [See the power-bi folder](power-bi)
 
 **Adobe Express:** Data Storytelling and Product Pitch with Generative AI trainings, with badges. [See the adobe folder](adobe)
